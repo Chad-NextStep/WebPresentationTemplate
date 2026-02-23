@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920">
+    <title>Presentation Framework</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/presentation.css?v=2">
+</head>
+<body>
+    <!-- Preloader Screen -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-title">Loading...</h1>
+            <div class="preloader-progress-container">
+                <div class="preloader-progress-bar" id="preloader-progress"></div>
+            </div>
+            <p class="preloader-percent" id="preloader-percent">0%</p>
+            <p class="preloader-status" id="preloader-status">Initializing...</p>
+        </div>
+    </div>
+
+    <!-- Slide Navigation -->
+    <nav class="slide-nav">
+        <button class="nav-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="nav-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="nav-dot" data-slide="2" aria-label="Slide 3"></button>
+        <button class="nav-dot" data-slide="3" aria-label="Slide 4"></button>
+        <button class="nav-dot" data-slide="4" aria-label="Slide 5"></button>
+    </nav>
+
+    <!-- Circle Expand Transition Overlay -->
+    <div class="slide-transition-overlay" id="circle-expand-transition">
+        <div class="transition-circle"></div>
+    </div>
+
+    <!-- Slides Container -->
+    <div class="slides-container">
+
+        <!-- Slide 1: Title -->
+        <section class="slide active" id="slide-1">
+            <div class="slide-background">
+                <div class="gradient-bg gradient-blue-purple"></div>
+            </div>
+            <div class="slide-content">
+                <h1 class="hero-title">Your Presentation Title</h1>
+                <p class="hero-subtitle">Subtitle or tagline goes here</p>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll or press arrow key</span>
+            </div>
+        </section>
+
+        <!-- Slide 2: Speaker / Team -->
+        <section class="slide" id="slide-2">
+            <div class="slide-background">
+                <div class="gradient-bg gradient-dark"></div>
+            </div>
+            <div class="slide-content">
+                <div class="two-column-layout">
+                    <div class="column">
+                        <div class="placeholder-image" style="width: 300px; height: 300px;">Speaker 1</div>
+                        <h2 class="column-title">Speaker Name</h2>
+                        <p class="column-subtitle">Title &amp; Organization</p>
+                    </div>
+                    <div class="column">
+                        <div class="placeholder-image" style="width: 300px; height: 300px;">Speaker 2</div>
+                        <h2 class="column-title">Speaker Name</h2>
+                        <p class="column-subtitle">Title &amp; Organization</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Full Image -->
+        <section class="slide slide-fullscreen-image" id="slide-3">
+            <div class="slide-background">
+                <div class="gradient-bg gradient-cyan-blue"></div>
+            </div>
+            <div class="slide-content">
+                <div class="placeholder-image" style="width: 80%; height: 70vh;">Full-screen image placeholder</div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Content -->
+        <section class="slide" id="slide-4">
+            <div class="slide-background">
+                <div class="gradient-bg gradient-purple-magenta"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="content-heading">Key Points</h2>
+                <ul class="content-list">
+                    <li>First important point about your topic</li>
+                    <li>Second point with supporting detail</li>
+                    <li>Third point to reinforce the message</li>
+                    <li>Final takeaway for the audience</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Slide 5: End / CTA -->
+        <section class="slide" id="slide-5">
+            <div class="slide-background">
+                <div class="gradient-bg gradient-blue-purple"></div>
+            </div>
+            <div class="slide-content">
+                <h1 class="hero-title">Thank You</h1>
+                <p class="hero-subtitle">Questions? Reach out at your@email.com</p>
+                <div class="placeholder-image qr-placeholder" style="width: 200px; height: 200px; margin: 2rem auto 0;">QR Code</div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="js/preloader.js?v=2"></script>
+    <script src="js/slide-config.js?v=2"></script>
+    <script src="js/presentation.js?v=2"></script>
+</body>
+</html>
